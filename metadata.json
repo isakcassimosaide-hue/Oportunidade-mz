@@ -1,0 +1,6 @@
+{
+  "name": "Oportunidades Moçambique",
+  "description": "Portal nacional de vagas de emprego, estágios, bolsas de estudo, formações, financiamento e concursos em Moçambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

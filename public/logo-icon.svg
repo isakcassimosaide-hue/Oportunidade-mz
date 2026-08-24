@@ -1,0 +1,105 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sunGoldGrad" x1="20" y1="20" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="40%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+
+    <linearGradient id="ringGoldGrad" x1="40" y1="100" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="60%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#C2410C" />
+    </linearGradient>
+
+    <linearGradient id="tealArrowGrad" x1="30" y1="170" x2="180" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#042F2E" />
+      <stop offset="30%" stop-color="#115E59" />
+      <stop offset="70%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+
+    <linearGradient id="arrowHighlight" x1="60" y1="140" x2="170" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#99F6E4" stop-opacity="0.8" />
+    </linearGradient>
+
+    <filter id="logoDropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="1" dy="3" stdDeviation="3" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Golden Sun Rays -->
+  <g fill="url(#sunGoldGrad)">
+    <polygon points="42,88 22,78 48,74" />
+    <polygon points="54,64 36,46 64,52" />
+    <polygon points="76,46 66,22 88,38" />
+    <polygon points="104,36 102,12 118,34" />
+    <polygon points="132,36 138,16 146,42" />
+  </g>
+
+  <!-- Golden / Amber Crescent Ring Base -->
+  <path
+    d="M 68 54
+       C 90 38, 126 40, 148 58
+       C 168 76, 172 108, 160 136
+       C 148 162, 118 178, 88 174
+       C 66 170, 48 156, 38 138
+       C 36 134, 42 128, 48 132
+       C 62 148, 84 156, 106 150
+       C 128 144, 146 124, 146 102
+       C 146 80, 130 62, 110 58
+       C 92 54, 76 60, 64 70
+       Z"
+    fill="url(#ringGoldGrad)"
+  />
+
+  <!-- Outer Sun Corona Arc -->
+  <path
+    d="M 52 70
+       A 62 62 0 0 1 144 48
+       L 138 58
+       A 52 52 0 0 0 60 76
+       Z"
+    fill="url(#sunGoldGrad)"
+  />
+
+  <!-- The Teal Growth Arrow -->
+  <g filter="url(#logoDropShadow)">
+    <path
+      d="M 38 116
+         C 44 148, 70 172, 102 172
+         C 124 172, 142 160, 150 144
+         L 136 136
+         C 128 148, 114 156, 98 156
+         C 74 156, 56 138, 54 114
+         L 78 142
+         L 104 112
+         L 142 150
+         L 158 54
+         L 68 76
+         L 94 98
+         L 72 124
+         Z"
+      fill="url(#tealArrowGrad)"
+    />
+
+    <polygon
+      points="138,34 186,38 174,86 160,68 128,104 114,90 148,56"
+      fill="url(#tealArrowGrad)"
+    />
+
+    <path
+      d="M 148 56
+         L 184 40
+         L 172 82
+         L 162 66
+         L 128 102
+         L 120 94
+         L 154 58
+         Z"
+      fill="url(#arrowHighlight)"
+      opacity="0.9"
+    />
+  </g>
+</svg>
